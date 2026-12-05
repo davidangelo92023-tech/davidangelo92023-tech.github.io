@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davidangelo92023-tech.github.io/sitemap.xml
